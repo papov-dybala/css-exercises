@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+.a_class{
+    background-color: pink;
+}
+.a_cool_class{
+    background-color: pink;
+    font-size: 20px;
+}
+#an_id{
+    color: blue;
+    font-size: 22px;
+}
+#an_id2{
+    background-color: lawngreen;
+    font-weight: bold;
+    
+}
