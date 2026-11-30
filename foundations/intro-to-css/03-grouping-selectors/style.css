@@ -1,1 +1,12 @@
 /* Add CSS Styling */
+.clickme,
+.no_me{
+    font-size: 30px;
+}
+.clickme{
+    background-color: black;
+    color: white
+}
+.no_me{
+    background-color: yellow;
+}
